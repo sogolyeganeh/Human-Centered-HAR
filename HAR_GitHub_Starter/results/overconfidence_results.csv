@@ -1,0 +1,4 @@
+Model,Total Errors,High Confidence Errors,Percentage of Errors (%)
+Random Forest,222,0,0.0
+SVM,155,42,27.096774193548388
+1D-CNN,237,75,31.645569620253166
