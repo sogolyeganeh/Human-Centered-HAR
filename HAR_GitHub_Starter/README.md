@@ -1,5 +1,11 @@
 # Beyond Accuracy: Human Activity Recognition
+## Live Interactive Dashboard
 
+Explore the interactive dashboard to investigate
+cross-subject generalization, model calibration,
+prediction uncertainty, and model reliability.
+
+[Launch Live Dashboard]([YOUR_STREAMLIT_URL](https://human-centered-har-sogol.streamlit.app/)
 **Cross-subject generalization, calibration, uncertainty and model reliability**  
 Sougol Yeganeh Sarhangi | Independent research project | December 2026
 
